@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Портфолио Амирхана Саркена, frontend-разработчика из Астаны.">
+    <title>Амирхан Саркен | Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Prata&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Стилизация.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="#home" aria-label="Перейти к началу страницы">
+                <span class="brand-mark">AS</span>
+                <span class="brand-text">Амирхан Саркен</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                Меню
+            </button>
+
+            <nav class="site-nav" id="site-nav">
+                <a href="#home" class="nav-link active">Главная</a>
+                <a href="#about" class="nav-link">Обо мне</a>
+                <a href="#skills" class="nav-link">Навыки</a>
+                <a href="#projects" class="nav-link">Проекты</a>
+                <a href="#experience" class="nav-link">Опыт</a>
+                <a href="#contact" class="nav-link">Контакты</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero section" id="home">
+                <div class="hero-copy reveal">
+                    <p class="eyebrow">Frontend Developer · Астана, Казахстан</p>
+                    <h1>Делаю интерфейсы, которые выглядят уверенно и работают без лишнего шума.</h1>
+                    <p class="hero-text">
+                        Верстаю адаптивные страницы, собираю чистую структуру и уделяю внимание
+                        деталям: ритму текста, состояниям кнопок, читаемости и поведению на мобильных устройствах.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#contact">Связаться</a>
+                        <a class="button button-secondary" href="#projects">Смотреть проекты</a>
+                    </div>
+                    <ul class="hero-stats">
+                        <li>
+                            <strong>03+</strong>
+                            <span>учебных и pet-проектов</span>
+                        </li>
+                        <li>
+                            <strong>100%</strong>
+                            <span>адаптивная верстка</span>
+                        </li>
+                        <li>
+                            <strong>UI</strong>
+                            <span>фокус на чистом визуале</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <aside class="hero-card reveal">
+                    <div class="hero-card-top">
+                        <span>Сейчас в фокусе</span>
+                        <span>2026</span>
+                    </div>
+                    <div class="hero-portrait" aria-hidden="true">AS</div>
+                    <div class="hero-card-body">
+                        <h2>Frontend</h2>
+                        <p>
+                            HTML, CSS, JavaScript, адаптивная верстка, анимации интерфейсов,
+                            аккуратная структура страницы и понятная навигация.
+                        </p>
+                    </div>
+                    <div class="hero-tags">
+                        <span>Landing Pages</span>
+                        <span>Portfolio</span>
+                        <span>Responsive UI</span>
+                    </div>
+                </aside>
+            </section>
+
+            <section class="section" id="about">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">Обо мне</p>
+                    <h2 class="section-title">Собираю страницы, которые выглядят собранно и читаются с первого экрана.</h2>
+                    <p class="section-text">
+                        Мне интересен frontend с упором на визуальную точность, адаптивность и
+                        понятный пользовательский путь. В работе люблю чистую сетку, выразительную
+                        типографику и предсказуемое поведение интерфейса.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <article class="info-card reveal">
+                        <h3>Подход</h3>
+                        <p>
+                            Сначала выстраиваю структуру контента, затем оформляю визуальную иерархию,
+                            после этого добавляю интерактивность без перегруза.
+                        </p>
+                    </article>
+                    <article class="info-card reveal">
+                        <h3>Что важно</h3>
+                        <p>
+                            Чистый HTML, аккуратный CSS, читаемые отступы, понятные состояния кнопок
+                            и нормальная работа на телефоне, планшете и десктопе.
+                        </p>
+                    </article>
+                    <article class="info-card reveal">
+                        <h3>Цель</h3>
+                        <p>
+                            Развиваться как frontend-разработчик, собирать сильные кейсы в портфолио
+                            и участвовать в реальных проектах, где важны скорость и качество.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="skills">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">Навыки</p>
+                    <h2 class="section-title">Технологии и инструменты, с которыми я работаю.</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card reveal">
+                        <h3>Frontend</h3>
+                        <div class="chip-list">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Flexbox</span>
+                            <span>Grid</span>
+                            <span>Responsive Design</span>
+                        </div>
+                    </article>
+                    <article class="skill-card reveal">
+                        <h3>UI и верстка</h3>
+                        <div class="chip-list">
+                            <span>Адаптивные макеты</span>
+                            <span>Секции и сетки</span>
+                            <span>Анимации</span>
+                            <span>Hover-состояния</span>
+                            <span>Типографика</span>
+                            <span>Семантический HTML</span>
+                        </div>
+                    </article>
+                    <article class="skill-card reveal">
+                        <h3>Процесс</h3>
+                        <div class="chip-list">
+                            <span>Редактирование макета</span>
+                            <span>Чистая структура</span>
+                            <span>Доработка UI</span>
+                            <span>Рефакторинг</span>
+                            <span>Базовый Git</span>
+                            <span>Внимание к деталям</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="projects">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">Проекты</p>
+                    <h2 class="section-title">Примеры того, как я оформляю и собираю интерфейсы.</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <span class="project-number">01</span>
+                        <h3>Персональный лендинг</h3>
+                        <p>
+                            Одностраничный сайт с сильным первым экраном, понятной структурой,
+                            акцентными кнопками и адаптацией под мобильные устройства.
+                        </p>
+                        <div class="project-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <span class="project-number">02</span>
+                        <h3>Страница портфолио</h3>
+                        <p>
+                            Портфолио с блоками «Обо мне», «Навыки», «Проекты», «Опыт» и «Контакты»,
+                            плавной навигацией и анимацией появления секций.
+                        </p>
+                        <div class="project-stack">
+                            <span>UI Layout</span>
+                            <span>Responsive</span>
+                            <span>Interaction</span>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <span class="project-number">03</span>
+                        <h3>Учебный интерфейс сервиса</h3>
+                        <p>
+                            Концепт страницы сервиса с карточками, визуальной иерархией и упором
+                            на читаемость, ритм и чистое композиционное решение.
+                        </p>
+                        <div class="project-stack">
+                            <span>Cards</span>
+                            <span>Grid</span>
+                            <span>Visual Design</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="experience">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">Опыт</p>
+                    <h2 class="section-title">Путь развития и практика в frontend.</h2>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline-item reveal">
+                        <span class="timeline-period">2025 - 2026</span>
+                        <h3>Практика на собственных проектах</h3>
+                        <p>
+                            Собираю учебные и pet-проекты, тренирую адаптивную верстку, структуру
+                            секций, оформление карточек и навигацию внутри страницы.
+                        </p>
+                    </article>
+                    <article class="timeline-item reveal">
+                        <span class="timeline-period">Сейчас</span>
+                        <h3>Усиление визуального уровня</h3>
+                        <p>
+                            Работаю над тем, чтобы интерфейсы выглядели собранно: улучшаю композицию,
+                            контраст, типографику и поведение элементов при взаимодействии.
+                        </p>
+                    </article>
+                    <article class="timeline-item reveal">
+                        <span class="timeline-period">Следующий шаг</span>
+                        <h3>Реальные задачи и коммерческий опыт</h3>
+                        <p>
+                            Ищу возможности для стажировки, фриланса или командной работы, где
+                            можно применять навыки на реальных продуктах и быстрее расти.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="contact">
+                <div class="contact-panel reveal">
+                    <div class="contact-copy">
+                        <p class="section-kicker">Контакты</p>
+                        <h2 class="section-title">Готов обсудить проект, стажировку или совместную работу.</h2>
+                        <p class="section-text">
+                            Если вам нужен аккуратный современный интерфейс, можно использовать этот блок
+                            как точку входа для связи. Ниже оставлены места под ваши реальные контакты.
+                        </p>
+                    </div>
+
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">ss1tec0dde@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Telegram</span>
+                            <span class="contact-value">@Luminosik</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">GitHub</span>
+                            <span class="contact-value">github.com/Luminosik</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>© <span id="current-year"></span> Амирхан Саркен. Frontend portfolio.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
